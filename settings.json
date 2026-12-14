@@ -1,0 +1,121 @@
+{
+    // ==========================================
+    // 1. WORKBENCH & APPEARANCE
+    // ==========================================
+
+    // Hides the secondary sidebar by default.
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+    // Uses Material Icon Theme for files and folders.
+    "workbench.iconTheme": "material-icon-theme",
+
+    // Disables editor tips.
+    "workbench.tips.enabled": false,
+
+    // Hides the editor minimap.
+    "editor.minimap.enabled": false,
+
+
+    // ==========================================
+    // 2. AI & COPILOT
+    // ==========================================
+
+    // Disables Copilot CLI command integration.
+    "chat.copilotCliCommand.enabled": false,
+
+    // Disables VS Code's built-in AI features.
+    "chat.disableAIFeatures": true,
+
+
+    // ==========================================
+    // 3. C / C++ CONFIGURATION
+    // ==========================================
+
+    // Specifies the GCC compiler installed through MSYS2 UCRT64.
+    "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/gcc.exe",
+
+
+    // ==========================================
+    // 4. CODE RUNNER
+    // ==========================================
+
+    // Saves the current file immediately before execution.
+    "code-runner.saveFileBeforeRun": true,
+
+    // Runs programs in the integrated terminal.
+    "code-runner.runInTerminal": true,
+
+    // Hides execution-start and completion messages.
+    "code-runner.showExecutionMessage": false,
+
+    // Clears previous terminal output before execution.
+    "code-runner.clearPreviousOutput": true,
+
+    // Uses the source file's directory as the working directory.
+    "code-runner.fileDirectoryAsCwd": true,
+
+    // Clears the terminal screen before compiling and running.
+    "code-runner.executorMap": {
+        "c": "Clear-Host; & 'C:/msys64/ucrt64/bin/gcc.exe' -Wall -Wextra -std=c23 \"$fileName\" -o \"$fileNameWithoutExt.exe\"; if ($LASTEXITCODE -eq 0) { & \".\\$fileNameWithoutExt.exe\" }",
+        "cpp": "Clear-Host; & 'C:/msys64/ucrt64/bin/g++.exe' -Wall -Wextra -std=c++23 \"$fileName\" -o \"$fileNameWithoutExt.exe\"; if ($LASTEXITCODE -eq 0) { & \".\\$fileNameWithoutExt.exe\" }"
+    },
+
+
+    // ==========================================
+    // 5. TERMINAL CONFIGURATION
+    // ==========================================
+
+    // Defines available terminal profiles on Windows.
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+        },
+
+        "Command Prompt": {
+            "path": "C:\\Windows\\System32\\cmd.exe",
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+
+        "Git Bash": {
+            "source": "Git Bash",
+            "icon": "terminal-git-bash"
+        },
+
+        "bash (MSYS2)": {
+            "path": "C:\\msys64\\usr\\bin\\bash.exe",
+            "args": [
+                "--login",
+                "-i"
+            ],
+            "env": {
+                "CHERE_INVOKING": "1",
+                "MSYSTEM": "UCRT64"
+            }
+        }
+    },
+
+    // Sets PowerShell as the default integrated terminal.
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+
+
+    // ==========================================
+    // 6. FILE MANAGEMENT
+    // ==========================================
+
+    // Automatically saves files after a short period of inactivity.
+    "files.autoSave": "afterDelay",
+
+    // Sets the auto-save delay to the minimum supported value (1 ms).
+    "files.autoSaveDelay": 1,
+
+    // ==========================================
+    // 7. PRIVACY & TELEMETRY
+    // ==========================================
+
+    // Disables VS Code telemetry collection.
+    "telemetry.telemetryLevel": "off",
+
+    // Disables automatic extension recommendations.
+    "extensions.ignoreRecommendations": true
+}
