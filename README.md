@@ -97,6 +97,29 @@ If you prefer to use **Code::Blocks** instead of VS Code, you can install it aft
 
 **Note:** Since GCC is already installed through MSYS2, use the Code::Blocks installer without bundled MinGW. If Code::Blocks does not detect GCC automatically, configure its compiler settings to use the MSYS2 UCRT64 GCC installation.
 
+### Configure Compiler Warnings
+
+To enable compiler warnings in Code::Blocks:
+
+1. Go to **Settings > Compiler... > Global compiler settings**.
+2. Under the **Warnings** tab, tick the following options:
+   - **Enable all common compiler warnings (overrides many other settings)**
+   - **Enable extra compiler warnings**
+3. Click **OK** to save the settings.
+
+These options enable GCC's common and additional compiler warnings, helping you identify potential errors, suspicious code, and programming mistakes.
+
+### Enable C++23 Support (Optional)
+
+If you want to use C++23 features, configure Code::Blocks to follow the C++23 standard:
+
+1. Go to **Settings > Compiler... > Global compiler settings**.
+2. Under the **Compiler settings > General** tab, tick:
+   - **Have g++ follow the C++23 ISO C++ language standard [-std=c++23]**
+3. Click **OK** to save the settings.
+
+**Note:** GCC 16.2 uses C++20 as its default language standard. Although some C++23 features may still compile without explicitly enabling C++23, the compiler may issue warnings because they are not part of the selected standard. Enable the C++23 option to compile explicitly under the C++23 standard.
+
 ## 7. Install Required Extensions in VS Code
 
 -   Open **Visual Studio Code**.
